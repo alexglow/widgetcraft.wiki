@@ -1,5 +1,5 @@
 # widgetcraft: arcane technological tools.
-My name for needlessly beautiful gadgetry with a wizardly aesthetic. I aim to construct a full suite of bespoke hardware tools to use in my everyday electronics work. (Plus, some pieces that are simply stylish!)
+Needlessly beautiful gadgetry with a wizardly aesthetic. I aim to construct a full suite of bespoke hardware tools to use in my everyday electronics work. (Plus, some pieces that are simply for enjoyment!)
 
 ### ATtiny85 programmer – [files](https://github.com/alexglow/widgetcraft/tree/main/ATtiny-dante), [project page](https://www.hackster.io/glowascii/attiny85-programmer-shield-for-arduino-uno-464d63)
 An adapter to load Arduino code onto the ATtiny85 chip, using an Uno as the programmer, based on a circuit by [Arjun Ganesan](https://www.hackster.io/arjun/programming-attiny85-with-arduino-uno-afb829). The board art is a public-domain illustration, ["Geryon"](https://www.oldbookillustrations.com/illustrations/geryon/), from Dante's Inferno.
