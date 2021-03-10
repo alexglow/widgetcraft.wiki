@@ -11,4 +11,4 @@ An adapter to load Arduino code onto the ESP-01 module (ESP8266), using an FTDI 
 A PCB ruler designed to use OSH Park's [After Dark](https://docs.oshpark.com/services/afterdark/) and [Flex](https://docs.oshpark.com/services/flex/) stack-ups. Featuring two public-domain images from [Quarles' Emblems](https://www.oldbookillustrations.com/titles/quarles-emblems/).
 
 ### Arcane circle generator – [project page](https://www.hackster.io/glowascii/inkplate-arcane-circle-generator-55a027)
-An epaper screen (InkPlate 6) that generates a new design every 20 seconds, unless turned off, in which case it keeps displaying the most recent one.
+An epaper screen (InkPlate 6) that generates a new "alchemical" design every 20 seconds, unless turned off, in which case it keeps displaying the most recent one.
