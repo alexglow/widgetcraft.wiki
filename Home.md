@@ -1,4 +1,4 @@
-## widgetcraft.
+# widgetcraft.
 My name for needlessly beautiful, arcane-styled gadgetry. I aim to construct a full suite of bespoke hardware tools to use in my everyday electronics work. (Plus, some pieces that are simply stylish!)
 
 ### ATtiny85 programmer – [files](https://github.com/alexglow/widgetcraft/tree/main/ATtiny-dante), [project page](https://www.hackster.io/glowascii/attiny85-programmer-shield-for-arduino-uno-464d63)
