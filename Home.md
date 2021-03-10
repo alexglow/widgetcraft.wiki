@@ -10,5 +10,8 @@ An adapter to load Arduino code onto the ESP-01 module (ESP8266), using an FTDI 
 ### Quarles' ruler – [files](https://github.com/alexglow/widgetcraft/tree/main/quarles-ruler)
 A PCB ruler designed to use OSH Park's [After Dark](https://docs.oshpark.com/services/afterdark/) and [Flex](https://docs.oshpark.com/services/flex/) stack-ups. Featuring two public-domain images from [Quarles' Emblems](https://www.oldbookillustrations.com/titles/quarles-emblems/).
 
+### Charmware – [project page](https://www.hackster.io/glowascii/charmware-modular-tech-jewelry-system-a237f5)
+Modular tech jewelry system; shared at EMF Camp 2018.
+
 ### Arcane circle generator – [project page](https://www.hackster.io/glowascii/inkplate-arcane-circle-generator-55a027)
 An epaper screen (InkPlate 6) that generates a new "alchemical" design every 20 seconds, unless turned off, in which case it keeps displaying the most recent one.
