@@ -2,7 +2,7 @@
 I aim to construct a full suite of bespoke hardware tools to use in my everyday electronics work, and other needlessly beautiful gadgetry with a wizardly aesthetic.
 
 ### [Robot familiars](https://github.com/alexglow/companion-bots/wiki)
-I made Archimedes, my AI owl familiar, for Bay Area Maker Faire 2018. That seems to have kicked off a whole scene, as it directly inspired my now-friend Odd Jayy to make his first companion bot, Asi, and he's really taken the concept to new creative heights; and there's now a growing community around wearable robots! I've also made Archie 2, and F3NR1R, a fennec fox 'bot.
+I made [Archimedes](https://www.hackster.io/glowascii/archimedes-the-ai-robot-owl-325ff5), my AI owl familiar, for Bay Area Maker Faire 2018. That seems to have kicked off a whole scene, as it directly inspired my now-friend Odd Jayy to make his first companion bot, Asi, and he's really taken the concept to new creative heights; and there's now a growing community around wearable robots! I've now also built [Archie 2](https://www.hackster.io/glowascii/archimedes-2-robot-owl-familiar-2348ef) and [F3NR1R](https://www.hackster.io/glowascii/f3nr1r-fennec-companion-ai-d71dca), a fennec fox 'bot.
 
 ### ATtiny85 programmer – [files](https://github.com/alexglow/widgetcraft/tree/main/ATtiny-dante), [project page](https://www.hackster.io/glowascii/attiny85-programmer-shield-for-arduino-uno-464d63)
 An adapter to load Arduino code onto the ATtiny85 chip, using an Uno as the programmer, based on a circuit by [Arjun Ganesan](https://www.hackster.io/arjun/programming-attiny85-with-arduino-uno-afb829). The board art is a public-domain illustration, ["Geryon"](https://www.oldbookillustrations.com/illustrations/geryon/), from Dante's Inferno.
