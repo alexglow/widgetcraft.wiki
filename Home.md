@@ -1,6 +1,9 @@
 # widgetcraft: arcane technological tools.
 I aim to construct a full suite of bespoke hardware tools to use in my everyday electronics work, and other needlessly beautiful gadgetry with a wizardly aesthetic.
 
+### [Robot familiars](https://github.com/alexglow/companion-bots/wiki)
+I made Archimedes, my AI owl familiar, for Bay Area Maker Faire 2018. That kicked off a whole scene, as it inspired my now-friend Odd Jayy to make his first companion bot, Asi, and he's really taken the concept further; there's now a growing community around wearable robots! I've also made Archie 2, and F3NR1R, a fennec fox 'bot.
+
 ### ATtiny85 programmer – [files](https://github.com/alexglow/widgetcraft/tree/main/ATtiny-dante), [project page](https://www.hackster.io/glowascii/attiny85-programmer-shield-for-arduino-uno-464d63)
 An adapter to load Arduino code onto the ATtiny85 chip, using an Uno as the programmer, based on a circuit by [Arjun Ganesan](https://www.hackster.io/arjun/programming-attiny85-with-arduino-uno-afb829). The board art is a public-domain illustration, ["Geryon"](https://www.oldbookillustrations.com/illustrations/geryon/), from Dante's Inferno.
 
@@ -9,9 +12,6 @@ An adapter to load Arduino code onto the ESP-01 module (ESP8266), using an FTDI 
 
 ### Quarles' ruler – [files](https://github.com/alexglow/widgetcraft/tree/main/quarles-ruler)
 A PCB ruler designed to use OSH Park's [After Dark](https://docs.oshpark.com/services/afterdark/) and [Flex](https://docs.oshpark.com/services/flex/) stack-ups. Featuring two public-domain images from [Quarles' Emblems](https://www.oldbookillustrations.com/titles/quarles-emblems/).
-
-### [Robot familiars](https://github.com/alexglow/companion-bots/wiki)
-I made Archimedes, my AI owl familiar, for Bay Area Maker Faire 2018. That kicked off a whole scene, as it inspired my now-friend Odd Jayy to make his first companion bot, Asi, and he's really taken the concept further; there's now a growing community around wearable robots!
 
 ### Charmware – [project page](https://www.hackster.io/glowascii/charmware-modular-tech-jewelry-system-a237f5)
 Modular tech jewelry system; shared at EMF Camp 2018. Created to help me (and others) start learning PCB design with a simple board.
