@@ -1,7 +1,7 @@
 # widgetcraft: arcane technological tools.
 I aim to construct a full suite of bespoke hardware tools to use in my everyday electronics work, and other needlessly beautiful gadgetry with a wizardly aesthetic.
 
-<img src="https://pbs.twimg.com/profile_images/1268250678045970432/o7a8izkP_400x400.jpg" width=200>  
+<img src="https://pbs.twimg.com/profile_images/1384655928625008648/u0Q9xLYD_400x400.jpg" width=200>  
 
 ### [Robot familiars](https://github.com/alexglow/companion-bots/wiki)
 I made [Archimedes](https://www.hackster.io/glowascii/archimedes-the-ai-robot-owl-325ff5), my AI owl familiar, for Bay Area Maker Faire 2018. That seems to have kicked off a whole scene, as it directly inspired my now-friend Odd Jayy to make his first companion bot, Asi, and he's really taken the concept to new creative heights; and there's now a growing community around wearable robots! I've now also built [Archie 2](https://www.hackster.io/glowascii/archimedes-2-robot-owl-familiar-2348ef) and [F3NR1R](https://www.hackster.io/glowascii/f3nr1r-fennec-companion-ai-d71dca), a fennec fox 'bot.
